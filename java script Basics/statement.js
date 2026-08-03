@@ -1,0 +1,6 @@
+console.log(" before my if statement ");
+let age=20;
+if(age>=18){
+    console.log("you can vote");
+    
+}
